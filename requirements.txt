@@ -1,0 +1,3 @@
+groq AQ.Ab8RN6KleltUro3i23WlQE4JHsLbWvlOckF2Fpuzco1n2XoCXw
+python-dotenv
+rich
